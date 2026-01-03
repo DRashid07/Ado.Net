@@ -1,0 +1,58 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\rashided\\Desktop\\ID ADONET\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{039F3874-55B1-420C-969D-DB5053465BA7}|ID ADONET\\ID ADONET.csproj|c:\\users\\rashided\\desktop\\id adonet\\id adonet\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{039F3874-55B1-420C-969D-DB5053465BA7}|ID ADONET\\ID ADONET.csproj|solutionrelative:id adonet\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{039F3874-55B1-420C-969D-DB5053465BA7}|ID ADONET\\ID ADONET.csproj|c:\\users\\rashided\\desktop\\id adonet\\id adonet\\program1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{039F3874-55B1-420C-969D-DB5053465BA7}|ID ADONET\\ID ADONET.csproj|solutionrelative:id adonet\\program1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{40ea2e6b-2121-4bb8-a43e-c83c04b51041}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Program1.cs",
+              "DocumentMoniker": "C:\\Users\\rashided\\Desktop\\ID ADONET\\ID ADONET\\Program1.cs",
+              "RelativeDocumentMoniker": "ID ADONET\\Program1.cs",
+              "ToolTip": "C:\\Users\\rashided\\Desktop\\ID ADONET\\ID ADONET\\Program1.cs",
+              "RelativeToolTip": "ID ADONET\\Program1.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-03T10:32:50.375Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\rashided\\Desktop\\ID ADONET\\ID ADONET\\Program.cs",
+              "RelativeDocumentMoniker": "ID ADONET\\Program.cs",
+              "ToolTip": "C:\\Users\\rashided\\Desktop\\ID ADONET\\ID ADONET\\Program.cs",
+              "RelativeToolTip": "ID ADONET\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACIAAAA1AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-03T09:30:09.729Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
